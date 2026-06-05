@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+
+<html lang="uk">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bonus Hub</title>
+
+<style>
+
+body{
+
+    margin:0;
+
+    background:#0f0f0f;
+
+    font-family:Arial;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    height:100vh;
+
+}
+
+.container{
+
+    width:350px;
+
+}
+
+.card{
+
+    background:#1b1b1b;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    margin-bottom:20px;
+
+    text-align:center;
+
+    border:1px solid #333;
+
+    transition:0.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    border-color:#ff0050;
+
+}
+
+.title{
+
+    font-size:24px;
+
+    margin-bottom:10px;
+
+}
+
+.text{
+
+    color:#bbb;
+
+    margin-bottom:20px;
+
+}
+
+.btn{
+
+    display:block;
+
+    background:#ff0050;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-weight:bold;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <div class="title">Platform 1</div>
+
+        <div class="text">
+
+            Welcome bonus available
+
+        </div>
+
+        <a class="btn" href="https://example1.com">
+
+            OPEN
+
+        </a>
+
+    </div>
+
+    <div class="card">
+
+        <div class="title">Platform 2</div>
+
+        <div class="text">
+
+            Daily rewards active
+
+        </div>
+
+        <a class="btn" href="https://example2.com">
+
+            OPEN
+
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
